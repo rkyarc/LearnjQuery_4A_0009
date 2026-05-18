@@ -1,0 +1,161 @@
+body {
+  background-color: #cbd5e1;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 30%;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 3px 3px rgba(0, 0, 0, 0.411);
+}
+
+.wrapper-form {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wrapper-form div h6 {
+  font-family: "Poppins", sans-serif;
+  margin: 5px;
+}
+
+h1 {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #4338ca;
+  margin-top: 0px;
+}
+
+#jumlahTugas {
+  font-size: 10px;
+  padding: 0;
+  margin: 0;
+  margin-left: 25px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 20px;
+}
+
+#inputTugas {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 75%;
+}
+
+#inputTgl {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  width: 80%;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4338ca;
+}
+
+#daftarTugas {
+  background: #f8fafc;
+  padding: 0;
+  margin: 5%;
+  margin-top: 0;
+}
+
+li {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  align-items: center;
+  border: 1px solid #4338ca;
+  border-radius: 10px;
+}
+
+li:hover {
+  background-color: #f8f8f8;
+}
+
+.div-fitur {
+  display: flex;
+  padding: 8px;
+  width: 30%;
+  gap: 0.3rem;
+  justify-content: end;
+}
+
+.btn-status {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  width: 15%;
+  padding: 1px;
+  color: white;
+  background-color: #daa464;
+}
+
+.btn-status:hover {
+  background-color: #cf9f2e;
+}
+
+.btn-delete {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 100%;
+  width: 20%;
+  height: 75%;
+  padding: 0;
+  color: white;
+  background-color: rgb(189, 0, 0);
+}
+
+.btn-delete:hover {
+  background-color: rgb(147, 0, 0);
+}
+
+.btn-edit {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  width: 30%;
+  padding: 0;
+  color: white;
+  background-color: #ffc94d;
+}
+
+.btn-edit:hover {
+  background-color: #cf9f2e;
+}
+
+h3 {
+  padding: 0;
+  padding-top: 10px;
+  padding-left: 20px;
+}
+
+.hapus {
+  background: #ef4444;
+}
+
+.hapus:hover {
+  background: #dc2626;
+}
